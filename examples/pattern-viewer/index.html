@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Awesome Design Pattern Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Awesome Design Pattern Explorer</h1>
+      <p>
+        A lightweight viewer that highlights a handful of curated resources from the
+        <code>awesome-design-patterns</code> list. Use it as a starting point for
+        experimenting with the design pattern examples referenced in the main
+        repository.
+      </p>
+      <button id="refresh" class="refresh-button" type="button">
+        🔄 Reload Data
+      </button>
+    </header>
+
+    <main id="content" class="content" aria-live="polite"></main>
+
+    <template id="category-template">
+      <section class="category">
+        <button class="category-toggle" type="button" aria-expanded="false">
+          <span class="category-name"></span>
+          <span class="category-chevron">▾</span>
+        </button>
+        <p class="category-description"></p>
+        <ul class="resource-list"></ul>
+      </section>
+    </template>
+
+    <template id="item-template">
+      <li class="resource-item">
+        <a class="resource-link" target="_blank" rel="noopener"></a>
+        <p class="resource-summary"></p>
+      </li>
+    </template>
+
+    <script src="app.js" type="module"></script>
+  </body>
+</html>

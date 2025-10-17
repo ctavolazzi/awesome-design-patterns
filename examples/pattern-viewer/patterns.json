@@ -1,0 +1,67 @@
+{
+  "categories": [
+    {
+      "name": "Programming Language Design Patterns",
+      "description": "Sample links to language-specific design pattern collections.",
+      "items": [
+        {
+          "title": "Java Design Patterns",
+          "url": "https://java-design-patterns.com/patterns/",
+          "summary": "Comprehensive catalog of Java implementations with UML diagrams and explanations."
+        },
+        {
+          "title": "Python Patterns",
+          "url": "https://github.com/faif/python-patterns",
+          "summary": "Community-driven collection of Pythonic design pattern implementations."
+        },
+        {
+          "title": "Design Patterns for Humans (JavaScript)",
+          "url": "https://github.com/sohamkamani/javascript-design-patterns-for-humans",
+          "summary": "Friendly explanations and examples of patterns in modern JavaScript."
+        }
+      ]
+    },
+    {
+      "name": "Cloud Architecture",
+      "description": "A glimpse at the cloud design pattern resources referenced by the main list.",
+      "items": [
+        {
+          "title": "AWS Cloud Design Patterns",
+          "url": "http://en.clouddesignpattern.org/index.php/Main_Page",
+          "summary": "Patterns for building resilient and scalable systems on AWS."
+        },
+        {
+          "title": "Azure Cloud Design Patterns",
+          "url": "https://learn.microsoft.com/azure/architecture/patterns",
+          "summary": "Official collection of architecture patterns for Microsoft Azure."
+        },
+        {
+          "title": "Serverless Patterns Collection",
+          "url": "https://serverlessland.com/patterns",
+          "summary": "Deployable solutions that pair diagrams with ready-to-run templates."
+        }
+      ]
+    },
+    {
+      "name": "General Architecture",
+      "description": "Representative architectural pattern references from the curated list.",
+      "items": [
+        {
+          "title": "Patterns of Enterprise Application Architecture",
+          "url": "https://martinfowler.com/eaaCatalog",
+          "summary": "Martin Fowler's catalog covering the foundations of enterprise systems."
+        },
+        {
+          "title": "System Design Primer",
+          "url": "https://github.com/donnemartin/system-design-primer",
+          "summary": "Hands-on repository for practicing system design interviews and concepts."
+        },
+        {
+          "title": "Reactive Design Patterns",
+          "url": "https://www.reactivedesignpatterns.com/categories.html",
+          "summary": "Companion site to the book that illustrates reactive system patterns."
+        }
+      ]
+    }
+  ]
+}
