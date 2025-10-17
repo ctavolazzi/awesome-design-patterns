@@ -7,7 +7,12 @@
 
 > A curated list of software and architecture related design patterns.
 
-[Software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern) - A general, reusable solution to a commonly occurring problem within a given context in software design. It is a description or template for how to solve a problem that can be used in many different situations. 
+[Software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern) - A general, reusable solution to a commonly occurring problem within a given context in software design. It is a description or template for how to solve a problem that can be used in many different situations.
+
+
+## Examples
+
+- [Pattern Viewer](examples/pattern-viewer/README.md) - A small static web app that visualises a subset of the curated links so you can quickly browse and jump to live resources.
 
 
 
